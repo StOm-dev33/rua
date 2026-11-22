@@ -5,6 +5,8 @@ import sysconfig
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def main() -> None:
     executable_name = "hebbian-robot-use-server"
     override = os.environ.get("HEBBIAN_ROBOT_USE_SERVER")

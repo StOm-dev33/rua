@@ -18,6 +18,8 @@ from scene import (
 from settings import MujocoSettings
 from sim_plant import PlantArm, serve_plants
 
+import utils.transport
+import utils.session
 CLI_HELP = """Development fixture for plant transport, control and camera validation.
 
 Start the station with a simulation profile, then run this fixture with the
